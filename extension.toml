@@ -1,0 +1,7 @@
+id = "vercel-ayu-theme"
+name = "Vercel Ayu Theme"
+version = "0.1.0"
+schema_version = 1
+authors = ["Hares Khalvati"]
+description = "A Vercel-inspired Ayu theme for Zed, featuring Dark, Mirage, and Light variants"
+repository = "https://github.com/har4s/zed-vercel-ayu-theme"
